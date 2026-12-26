@@ -1,0 +1,13 @@
+{
+  "name": "niwashi",
+  "owner": {
+    "name": "Hoseok Choi"
+  },
+  "plugins": [
+    {
+      "name": "niwashi",
+      "source": "./",
+      "description": "Finds the work your agents redo a different way in every session, so you can prune it."
+    }
+  ]
+}
