@@ -23,6 +23,14 @@ claude --plugin-dir ./zanshin
 ## Use
 
 ```
+/zanshin:collect
+```
+
+It reads the Claude Code session records on your computer for the current folder, counts failures with a script, and suggests up to three problems to look at. It stores nothing, and the same command gives the same list again. It needs Python 3.9 or later. It masks common token formats in what it prints, but not every secret.
+
+It finds only some failures today. What it looks for will change.
+
+```
 /zanshin:constrain agents keep storing local time where UTC is required
 ```
 
