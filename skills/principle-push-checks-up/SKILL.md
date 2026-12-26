@@ -22,5 +22,3 @@ Then:
 - Size the check with [Fit the Constraint](../principle-fit-the-constraint/SKILL.md) before you build it. A higher layer binds more work, so a wrong check there does more harm.
 - Delete the rule, skill, or review step that the check replaces.
 - Leave a problem alone if it happened once and did little harm. A check also costs time to build and keep.
-
-The layers come from Lauren Tan's [poteto pyramid](https://www.youtube.com/watch?v=7_kbBlaCQ9k&t=2366s).
