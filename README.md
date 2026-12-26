@@ -31,6 +31,12 @@ It reads the Claude Code session records on your computer for the current folder
 It finds only some failures today. What it looks for will change.
 
 ```
+/zanshin:collect what did this week cost?
+```
+
+It adds up the tokens at list price and splits them by message, subagent, kind of token, skill, tool, model, effort, context size, or day. The dollars are an estimate, not your bill. Claude Code deletes session records after 30 days unless you change `cleanupPeriodDays`, so older work is gone.
+
+```
 /zanshin:constrain agents keep storing local time where UTC is required
 ```
 

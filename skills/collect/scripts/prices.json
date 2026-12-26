@@ -1,0 +1,28 @@
+{
+  "checked": "2026-12-26",
+  "source": "https://platform.claude.com/docs/en/about-claude/pricing",
+  "about": "US dollars per million tokens. A 5-minute cache write costs 1.25x the input price and a 1-hour write 2x. When a price changes, add a row with the day it starts, below the old one.",
+  "models": [
+    {"model": "claude-fable-5-2", "input": 8, "output": 40, "read": 0.20, "fast": 2},
+    {"model": "claude-mythos-5-2", "input": 8, "output": 40, "read": 0.20, "fast": 2},
+    {"model": "claude-fable-5-1", "input": 10, "output": 50, "read": 0.25},
+    {"model": "claude-mythos-5-1", "input": 10, "output": 50, "read": 0.25},
+    {"model": "claude-fable-5", "input": 10, "output": 50, "read": 1},
+    {"model": "claude-mythos-5", "input": 10, "output": 50, "read": 1},
+    {"model": "claude-opus-5-6", "input": 4, "output": 20, "read": 0.20, "fast": 2},
+    {"model": "claude-opus-5-5", "input": 4, "output": 20, "read": 0.20, "fast": 2},
+    {"model": "claude-opus-5", "input": 5, "output": 25, "read": 0.50, "fast": 2},
+    {"model": "claude-opus-4-8", "input": 5, "output": 25, "read": 0.50},
+    {"model": "claude-opus-4-7", "input": 5, "output": 25, "read": 0.50},
+    {"model": "claude-opus-4-6", "input": 5, "output": 25, "read": 0.50},
+    {"model": "claude-opus-4-5", "input": 5, "output": 25, "read": 0.50},
+    {"model": "claude-sonnet-5-6", "input": 2, "output": 10, "read": 0.10},
+    {"model": "claude-sonnet-5-5", "input": 2, "output": 10, "read": 0.20},
+    {"model": "claude-sonnet-5-5", "from": "2026-10-07", "input": 2, "output": 10, "read": 0.10},
+    {"model": "claude-sonnet-5", "input": 2, "output": 10, "read": 0.20},
+    {"model": "claude-sonnet-4-6", "input": 3, "output": 15, "read": 0.30},
+    {"model": "claude-sonnet-4-5", "input": 3, "output": 15, "read": 0.30},
+    {"model": "claude-haiku-5-5", "input": 0.10, "output": 0.50, "read": 0.01, "over_100k": 5},
+    {"model": "claude-haiku-4-5", "input": 1, "output": 5, "read": 0.10}
+  ]
+}
