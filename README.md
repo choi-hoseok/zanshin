@@ -1,23 +1,29 @@
-# niwashi
+# zanshin
 
-庭師, a gardener.
+残心, the mind that stays after the arrow is gone.
 
-An agent hits an error, works around it, and moves on. The next session hits the same error. No single session can see that, and nobody tells you.
+**release the arrow, watch where it lands, then aim again.**
 
-niwashi reads your Claude Code transcripts across sessions and repos, counts what agents keep redoing, and shows you what to prune.
+[shuhari](https://github.com/choi-hoseok/shuhari) is for doing the work. zanshin is for looking back on it, across sessions and repos, so the next one goes better.
 
-[shuhari](https://github.com/choi-hoseok/shuhari) is for doing the work. niwashi is for looking after the place where the work happens.
+This is an early draft. What it does will change.
 
 ## Install
 
 ```
-/plugin install niwashi --marketplace choi-hoseok/niwashi
+/plugin install zanshin --marketplace choi-hoseok/zanshin
+```
+
+To try a local copy:
+
+```bash
+claude --plugin-dir ./zanshin
 ```
 
 ## Use
 
 ```
-/niwashi:look
+/zanshin:look
 ```
 
 It asks which projects to read, counts repeated one-off scripts and repeated errors, opens real examples, and suggests up to three changes. It changes nothing itself.
@@ -34,7 +40,7 @@ skills/look/scripts/look.py match 'git worktree add' --project my-app
 
 ## Your transcripts
 
-The script only reads transcripts on your machine and prints counts and samples. It masks common token formats, but not every secret. When you run `/niwashi:look`, Claude reads that output like any other command output.
+The script only reads transcripts on your machine and prints counts and samples. It masks common token formats, but not every secret. When you run `/zanshin:look`, Claude reads that output like any other command output.
 
 Claude Code can change its transcript format in any release. If the script finds nothing to read, it stops with an error.
 

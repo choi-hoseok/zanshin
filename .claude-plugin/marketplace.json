@@ -1,13 +1,13 @@
 {
-  "name": "niwashi",
+  "name": "zanshin",
   "owner": {
     "name": "Hoseok Choi"
   },
   "plugins": [
     {
-      "name": "niwashi",
+      "name": "zanshin",
       "source": "./",
-      "description": "Finds the work your agents redo a different way in every session, so you can prune it."
+      "description": "Look back on finished work with your agents, see where it landed, and do the next one better."
     }
   ]
 }

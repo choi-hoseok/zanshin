@@ -1,6 +1,6 @@
 ---
 name: look
-description: "Find work that agents redo a different way in every session and that nobody has noticed. Reads transcripts across sessions and repos, counts repeated one-off scripts and repeated errors, and reports what to prune. Changes nothing. Use for /niwashi:look."
+description: "Find work that agents redo a different way in every session and that nobody has noticed. Reads transcripts across sessions and repos, counts repeated one-off scripts and repeated errors, and reports what to prune. Changes nothing. Use for /zanshin:look."
 disable-model-invocation: true
 allowed-tools: Bash("${CLAUDE_SKILL_DIR}/scripts/look.py" *)
 ---
