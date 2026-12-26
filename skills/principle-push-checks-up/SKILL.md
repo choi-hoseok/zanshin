@@ -19,7 +19,7 @@ Ask in order and stop at the first yes.
 Then:
 
 - Say why each higher layer can't stop it.
-- Show that the new check fails on a real past case.
+- Size the check with [Fit the Constraint](../principle-fit-the-constraint/SKILL.md) before you build it. A higher layer binds more work, so a wrong check there does more harm.
 - Delete the rule, skill, or review step that the check replaces.
 - Leave a problem alone if it happened once and did little harm. A check also costs time to build and keep.
 
