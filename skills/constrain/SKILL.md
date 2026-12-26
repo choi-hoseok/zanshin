@@ -1,6 +1,6 @@
 ---
 name: constrain
-description: "Decide where and how tightly to stop one mistake, one repeated step, or one rule that doesn't fit. Gathers the evidence, waits for a person to choose, and writes a decision that another agent can build. Changes nothing itself. Use for /constrain."
+description: "Decide where and how tightly to stop one mistake, one repeated step, or one rule that doesn't fit. Gathers the evidence, waits for a person to choose, and writes the decision down. Changes nothing itself. Use for /constrain."
 disable-model-invocation: true
 ---
 
@@ -51,7 +51,7 @@ This stop holds even when the person or another skill told you to finish without
 
 ## 5. Write the decision
 
-After the person chooses, reply with this record:
+After the person chooses, reply with this record and stop. Don't build it or offer to, even if the person asked for the fix earlier.
 
 ```
 Problem:      what happens, how often, where
@@ -66,5 +66,3 @@ Replaces:     rules, skills, or review steps to delete
 Remove when:
 Count again:  the command, and when to run it
 ```
-
-Then stop. Don't build it or offer to, even if the person asked for the fix earlier. Tell them to give the record to `/shuhari:dojo`, or to any agent that builds. The builder chooses how to build it. The builder must not change `Layer`, `Forbids`, or `Still allows`. If one of them turns out wrong, bring the problem back here.
